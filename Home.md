@@ -11,5 +11,5 @@
 4. [Структури даних та рекомендації щодо їх підбору](https://github.com/mykytaishchenko/SocialNetworkGraph/wiki/%D0%A0%D0%B5%D0%BA%D0%BE%D0%BC%D0%B5%D0%BD%D0%B4%D0%B0%D1%86%D1%96%D1%97-%D0%BF%D0%BE-%D0%BF%D1%96%D0%B4%D0%B1%D0%BE%D1%80%D1%83-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80-%D0%B4%D0%B0%D0%BD%D0%B8%D1%85)
 ## Етап 3
 1. Опис абстрактних типів даних
-2. Діаграма класів структур даних
+2. [Діаграма класів структур даних](https://github.com/mykytaishchenko/SocialNetworkGraph/wiki/%D0%94%D1%96%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%96%D0%B2-%D1%81%D1%82%D1%80%D1%83%D0%BA%D1%82%D1%83%D1%80-%D0%B4%D0%B0%D0%BD%D0%B8%D1%85)
 3. [Діаграма класів абстрактних типів даних](https://github.com/mykytaishchenko/SocialNetworkGraph/wiki/%D0%94%D1%96%D0%B0%D0%B3%D1%80%D0%B0%D0%BC%D0%B0-%D0%BA%D0%BB%D0%B0%D1%81%D1%96%D0%B2-ADT)
